@@ -13,4 +13,4 @@ GoalGrid is a modern soccer application designed to bring players, teams, and da
   Organize matches, practices, and events بسهولة.
 
 - 👥 **Team Management**  
-  Manage players, lineups, and team communication.
+  Manage players, lineups, and team communication
